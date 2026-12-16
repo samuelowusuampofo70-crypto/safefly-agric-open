@@ -11,7 +11,9 @@ sent to anyone.
    gives a chemical rate for a product that is not on the Ghana EPA register.
 4. Conflicts are shown. When two official documents give different numbers, the card says so and uses the safer
    value.
-5. Human approval. Cards are approved by the project lead only after the checks above pass.
+5. Approval under fixed rules. A card is approved only when both readers agree, the gate passes and a final
+   check passes, under rules the project lead set. No extension officer has reviewed the cards yet. Officer review
+   is the first step of the field pilot.
 
 ## The nightly safety test
 

@@ -26,7 +26,8 @@ This repository is a small, open sample of that work. It is here so others can s
 
 ## Where things stand (December 2026)
 
-- 651 official documents read, 130,098 checked facts, 1,380 approved cards.
+- 651 official documents read, 130,098 checked facts, 1,380 approved cards (approved under the checks in
+  `docs/SAFETY.md`; not yet reviewed by an extension officer).
 - Built and tested in simulation. It has not yet been used by farmers. A field trial with farmer groups and
   extension officers in Ashanti is the next step.
 
